@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Pelanggan Hotel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Sistem Informasi Data Pelanggan Hotel</h1>
+      <p>Dashboard Sistem Informasi Hotel</p>
+    </header>
+
+    <section class="menu">
+      <h2>Selamat Datang</h2>
+
+      <p>Nama: <strong id="namaPengguna">Memuat...</strong></p>
+      <p>Email: <span id="emailPengguna">Memuat...</span></p>
+      <p>Role: <strong id="rolePengguna">Memuat...</strong></p>
+
+      <hr>
+
+      <h2>Menu Utama</h2>
+
+      <button id="tombolPelanggan" type="button">
+        Lihat Data Pelanggan
+      </button>
+
+      <p id="keterangan"></p>
+
+      <button id="tombolKeluar" type="button">
+        Keluar
+      </button>
+    </section>
+  </div>
+
+  <script type="module" src="./dashboard.js"></script>
+</body>
+</html>

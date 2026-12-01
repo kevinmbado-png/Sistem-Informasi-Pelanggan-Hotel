@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Pelanggan Hotel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Sistem Informasi Data Pelanggan Hotel</h1>
+      <p>Dashboard Pengelolaan Data Pelanggan</p>
+    </header>
+
+    <section class="menu">
+      <h2>Data Pelanggan</h2>
+      <p>Kelola biodata pelanggan hotel dengan mudah.</p>
+      <button type="button" id="tambahPelanggan">+ Tambah Pelanggan</button>
+      <button type="button" onclick="location.href='dashboard.html'">
+        Kembali ke Dashboard
+      </button>
+    </section>
+
+    <section id="formPelanggan" class="form-box" hidden>
+      <h2>Formulir Biodata Pelanggan</h2>
+      <input id="nama" placeholder="Nama lengkap">
+      <input id="nik" placeholder="NIK">
+      <input id="emailPelanggan" type="email" placeholder="Email">
+      <input id="noHp" placeholder="Nomor HP">
+      <input id="tempatLahir" placeholder="Tempat lahir">
+      <input id="tanggalLahir" type="date">
+      <input id="alamat" placeholder="Alamat lengkap">
+      <input id="pekerjaan" placeholder="Pekerjaan">
+
+      <button type="button" id="simpanPelanggan">Simpan Data</button>
+      <button type="button" id="batalPelanggan">Batal</button>
+    </section>
+
+    <section class="table-box">
+      <h2>Daftar Pelanggan Hotel</h2>
+      <p id="jumlahData">Menghubungkan ke database...</p>
+
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Nama</th>
+              <th>Email</th>
+              <th>No. HP</th>
+              <th>Alamat</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="daftarPelanggan">
+            <tr><td colspan="5">Memuat data...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="./pelanggan.js"></script>
+</body>
+</html>
